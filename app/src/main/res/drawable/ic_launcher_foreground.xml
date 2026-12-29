@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#DFD7C8"
+        android:pathData="M31,34h46c4.4,0 8,3.6 8,8v32c0,4.4 -3.6,8 -8,8H31c-4.4,0 -8,-3.6 -8,-8V42c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Main notebook card -->
+    <path
+        android:fillColor="#FFFEFA"
+        android:strokeColor="#4E4942"
+        android:strokeWidth="3"
+        android:pathData="M31,30h46c4.4,0 8,3.6 8,8v32c0,4.4 -3.6,8 -8,8H31c-4.4,0 -8,-3.6 -8,-8V38c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Spine / accent strip -->
+    <path
+        android:fillColor="#36423E"
+        android:pathData="M31,30h10v48H31c-4.4,0 -8,-3.6 -8,-8V38c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Ruled lines -->
+    <path
+        android:strokeColor="#4E4942"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M50,45h24M50,55h20M50,65h14" />
+    <!-- Sage corner dot -->
+    <path
+        android:fillColor="#6E8E72"
+        android:pathData="M73,65m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>
